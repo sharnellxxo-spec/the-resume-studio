@@ -1,0 +1,87 @@
+THE RESUME STUDIO — FINAL ASSESSMENT CATALOGUE & QUALITY FRAMEWORK
+Working product specification | South Africa-first launch | Prices in ZAR
+
+IMPORTANT STATUS
+The website includes demonstration question sets and proposed retail prices. The questions are original educational practice items, not validated psychometric instruments, official examinations or employment-selection tests. Payment checkout is not connected. Do not sell or market these as professionally validated until qualified review, piloting, fairness analysis, and evidence appropriate to the intended use have been completed.
+
+RECOMMENDED CUSTOMER EXPERIENCE
+Immediate on-screen score and explanation, with a printable/downloadable PDF report generated in the browser. Do not require email delivery for instant results. A future optional account can retain reports only after privacy, security, consent and deletion controls are implemented.
+
+PRICING — PROPOSED RETAIL PRICES
+Basic Mathematics & Workplace Numeracy — R49
+Logic & Analytical Reasoning — R59
+Work-Style Reflection — R69
+Career Strengths & Learning Reflection — R79
+English C1 Practice — R99
+English C2 Practice — R129
+Healthcare & Caregiving Readiness — R69
+Education & Learning Support Readiness — R69
+Finance & Administration Readiness — R69
+IT & Digital Readiness — R79
+Retail & Customer Service Readiness — R59
+Hospitality & Tourism Readiness — R59
+Trades & Technical Readiness — R79
+Sales & Marketing Readiness — R69
+Leadership & Management Readiness — R89
+Logistics & Supply Chain Readiness — R69
+Creative & Communications Readiness — R69
+Graduate & Entry-Level Readiness — R59
+
+BUNDLE TESTS
+Career Starter Assessment Bundle (math + logic + strengths reflection) — R149
+Workplace Readiness Bundle (choose any three job-family practice tests) — R169
+Advanced English Bundle (C1 + C2 practice) — R199
+All prices are launch hypotheses for testing, not market-validated price recommendations. Display the full price before checkout; no hidden subscription or auto-renewal.
+
+ASSESSMENT BLUEPRINT AND ROLE ALIGNMENT
+1. Basic Mathematics & Workplace Numeracy: percentages, ratios, averages, time, money, measurement, unit conversion and data interpretation. Relevant to finance/admin, retail, hospitality, logistics, trades and general workplace roles.
+2. Logic & Analytical Reasoning: sequences, deduction, classification, conditional logic and pattern recognition. General practice only; do not infer IQ or job suitability.
+3. Work-Style Reflection: statements about collaboration, structure, adaptability, autonomy, communication and task preference. Descriptive feedback only; no type labels or diagnosis.
+4. Career Strengths & Learning Reflection: preferred tasks, learning methods, interest themes and self-identified development priorities. Not an ability test or validated interest inventory.
+5. English C1 Practice: advanced reading, inference, vocabulary in context, formal register and argument structure. The current web sample covers reading only. A full product needs independently reviewed reading, writing, listening and speaking tasks with CEFR-aligned rubrics.
+6. English C2 Practice: nuance, synthesis, implied meaning, precision and register. The current web sample covers reading only. A full product needs all four skills and educator review.
+7. Healthcare & Caregiving: dignity, confidentiality, safety awareness, scope of role and escalation. Not clinical training, clinical judgement certification or a substitute for qualifications.
+8. Education & Learning Support: inclusion, communication, safeguarding awareness and adapting instruction. Not a teaching qualification or safeguarding certification.
+9. Finance & Administration: reconciliation, numerical accuracy, confidentiality, audit trails and prioritisation. Not an accounting qualification.
+10. IT & Digital: troubleshooting, security awareness, documentation, privacy and user communication. Not an IT certification.
+11. Retail & Customer Service: customer service recovery, cash/stock accuracy, product information and fair prioritisation.
+12. Hospitality & Tourism: guest service, allergy/safety escalation, hygiene awareness, teamwork and service calculations. Not food-safety certification.
+13. Trades & Technical: measurement, equipment safety, fault-finding and specification checking. Not a trade test or authorisation to operate equipment.
+14. Sales & Marketing: needs analysis, ethical selling, conversion arithmetic, feedback and evidence-based messaging.
+15. Leadership & Management: delegation, conflict response, prioritisation, feedback and accountability. Not a leadership credential.
+16. Logistics & Supply Chain: inventory, dispatch, route arithmetic, scheduling, damage reporting and safety.
+17. Creative & Communications: brief interpretation, audience awareness, editing, factual accuracy and feedback.
+18. Graduate & Entry-Level: learning agility, teamwork, research, deadline management and communication.
+
+SCORING AND REPORTS
+Knowledge/practice quizzes: raw correct answers, percentage, item-by-item explanation, and topics to revisit. Do not create percentile ranks, pass/fail hiring thresholds, IQ scores or norm-based claims without evidence.
+Reflection tools: descriptive summaries of the user's selected responses; no diagnostic labels or occupational predictions.
+Language practice: report skill-area feedback only where tasks and rubrics support it. Automated scoring of open writing/speaking requires trained human review or appropriately evaluated technology.
+Reports should include date, assessment name/version, number of questions, raw score where applicable, limitations, explanations and suggested learning steps. Include a clear “not a certificate” statement.
+
+PROFESSIONAL / LEGAL SAFEGUARDS
+A. The AERA/APA/NCME Standards for Educational and Psychological Testing emphasise validity evidence, reliability, fairness and appropriate interpretation for the intended purpose.
+B. The International Test Commission's test-use guidance states that tests should be supported by evidence of reliability and validity for intended use and that evidence should be open to scrutiny.
+C. In South Africa, section 8 of the Employment Equity Act requires psychological and similar employment assessments to be scientifically valid and reliable, fairly applicable and not biased. Applicants are included in the Act's scope. A disclaimer does not make an unvalidated employment-selection test lawful.
+D. South African psychological testing and classification are regulated. Instruments measuring psychological constructs may be classified for use by appropriately registered professionals. Obtain advice from a South African industrial/organisational psychologist or registered psychometrist and legal counsel before developing or offering personality, aptitude or psychometric instruments.
+E. Do not administer these tools to employers as candidate screening, rank applicants, or use them to reject candidates. Keep them as voluntary self-development practice tools unless and until the legal and professional requirements for another use are satisfied.
+F. Do not use protected or sensitive personal characteristics to score, segment or infer job suitability. Provide accessible alternatives and review cultural/linguistic fairness.
+G. Publish a privacy notice, terms, refund policy, contact details, data retention and deletion process before collecting data or accepting payments.
+
+DISCLAIMER — DISPLAY BEFORE PURCHASE AND ON EACH REPORT
+The Resume Studio assessments are educational practice and self-reflection tools. They are not clinical, psychological or psychiatric evaluations and do not diagnose any condition. Unless a specific assessment is expressly identified as independently validated for a stated use and population, it has not been clinically validated, normed or validated for employment selection. Scores are indicative of performance on the questions presented and should not be treated as definitive, objective or professional conclusions. They do not measure personal worth, determine intelligence, certify competence or establish suitability for a job. They are not a substitute for assessment or advice from a suitably qualified professional and do not guarantee employment, admission, promotion or certification. Language practice is not an official examination and does not award a CEFR certificate.
+
+QUALITY DEVELOPMENT PLAN BEFORE CLAIMING PROFESSIONAL STANDARD
+1. Engage a registered South African industrial/organisational psychologist or psychometrist to advise on test classification, intended construct, use and professional boundaries.
+2. Define each construct, target population, purpose and interpretation before writing items.
+3. Conduct expert content review and cognitive interviews with diverse participants.
+4. Pilot on a sufficiently diverse sample; examine item difficulty, discrimination, internal consistency where appropriate, test-retest reliability and measurement error.
+5. Investigate fairness and differential item functioning across relevant language, cultural and accessibility groups.
+6. Establish validity evidence for each intended interpretation and use. Norms require a relevant, adequately sized and representative sample.
+7. Document administration conditions, scoring, missing data, accommodations, limitations and technical manual.
+8. Have language educators review C1/C2 tasks against the Council of Europe's CEFR Companion Volume. Do not claim official CEFR certification.
+9. Conduct accessibility, security, privacy, mobile-device and browser testing.
+10. Maintain item/version control, correction logs and a process for challenging errors.
+
+WEBSITE / PAYMENT LAUNCH STATUS
+The website is a static, mobile-friendly front-end. Sample tests run in the browser and generate printable reports. Prices are displayed as proposed retail prices, but no payment gateway, customer accounts, secure result storage, automated email delivery or backend assessment service is connected. Connect and test checkout, product delivery, privacy, refund and customer support before accepting money.
